@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="441" viewBox="0 0 800 441" role="img" aria-label="neofetch: Aryan Kumar, Software Engineer at Loop Health">
+<style>
+  text { font-family: 'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace; font-size: 14px; white-space: pre; }
+  .dim { fill: #7d8590; }
+  .fg { fill: #e6edf3; }
+  .key { fill: #39d353; font-weight: 700; }
+  .title { fill: #39d353; font-weight: 700; }
+  .at { fill: #e6edf3; font-weight: 700; }
+  .path { fill: #58a6ff; }
+  .fade { opacity: 0; animation: in .35s ease-out forwards; }
+  @keyframes in { from { opacity: 0; transform: translateX(-6px); } to { opacity: 1; transform: none; } }
+  .type { animation: type 1s steps(8, end) .3s both; }
+  @keyframes type { from { width: 0; } to { width: 69.2px; } }
+  .cursor { animation: blink 1s step-end infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+</style>
+<defs>
+  <clipPath id="typed"><rect class="type" x="145.6" y="52" height="20" width="0"/></clipPath>
+  <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#21262d"/><stop offset="1" stop-color="#161b22"/></linearGradient>
+</defs>
+<rect x="0.5" y="0.5" width="799" height="440" rx="12" fill="#0d1117" stroke="#30363d"/>
+<path d="M0.5 12.5 a12 12 0 0 1 12 -12 h775 a12 12 0 0 1 12 12 v19.5 h-799 z" fill="url(#bar)"/>
+<line x1="0.5" y1="32" x2="799.5" y2="32" stroke="#30363d"/>
+<circle cx="22" cy="16.5" r="6" fill="#ff5f57"/><circle cx="42" cy="16.5" r="6" fill="#febc2e"/><circle cx="62" cy="16.5" r="6" fill="#28c840"/>
+<text x="400.0" y="21" text-anchor="middle" class="dim" style="font-size:12px">aryan@loop: ~ — zsh — 120×32</text>
+
+<text x="28" y="66"><tspan class="title">aryan@loop</tspan><tspan class="fg">:</tspan><tspan class="path">~</tspan><tspan class="fg">$ </tspan></text>
+<text x="145.6" y="66" class="fg" clip-path="url(#typed)">neofetch</text>
+<text x="28" y="97" class="fade" style="animation-delay:1.45s"><tspan fill="#0e4429">        </tspan><tspan fill="#0e4429">`</tspan><tspan fill="#106b34">..</tspan><tspan fill="#0e4429">`</tspan><tspan fill="#106b34">.-</tspan><tspan fill="#178a3e">--</tspan><tspan fill="#106b34">--</tspan></text>
+<text x="28" y="116" class="fade" style="animation-delay:1.52s"><tspan fill="#0e4429">     </tspan><tspan fill="#0e4429">` </tspan><tspan fill="#106b34">/</tspan><tspan fill="#178a3e">-</tspan><tspan fill="#26a641">-</tspan><tspan fill="#2fbf4f">-</tspan><tspan fill="#1f9e48">-</tspan><tspan fill="#178a3e">r</tspan><tspan fill="#1f9e48">c</tspan><tspan fill="#2fbf4f">h</tspan><tspan fill="#39d353">$</tspan><tspan fill="#2fbf4f">--</tspan><tspan fill="#1f9e48">-</tspan><tspan fill="#178a3e">-</tspan><tspan fill="#106b34">\</tspan></text>
+<text x="28" y="135" class="fade" style="animation-delay:1.59s"><tspan fill="#0e4429">    </tspan><tspan fill="#0e4429">`</tspan><tspan fill="#106b34">.</tspan><tspan fill="#178a3e">/</tspan><tspan fill="#39d353">/$&amp;&amp;$$</tspan><tspan fill="#2fbf4f">hh</tspan><tspan fill="#39d353">$</tspan><tspan fill="#6ef08a">000</tspan><tspan fill="#39d353">-</tspan><tspan fill="#2fbf4f">\</tspan><tspan fill="#106b34">\</tspan></text>
+<text x="28" y="154" class="fade" style="animation-delay:1.66s"><tspan fill="#0e4429">   </tspan><tspan fill="#106b34">.</tspan><tspan fill="#2fbf4f">/-</tspan><tspan fill="#39d353">&amp;&amp;&amp;</tspan><tspan fill="#6ef08a">00</tspan><tspan fill="#39d353">&amp;&amp;&amp;&amp;&amp;</tspan><tspan fill="#6ef08a">0000</tspan><tspan fill="#39d353">&amp;\</tspan><tspan fill="#26a641">\</tspan></text>
+<text x="28" y="173" class="fade" style="animation-delay:1.73s"><tspan fill="#0e4429"> </tspan><tspan fill="#0e4429">`</tspan><tspan fill="#106b34">.</tspan><tspan fill="#2fbf4f">/</tspan><tspan fill="#39d353">$&amp;</tspan><tspan fill="#6ef08a">00</tspan><tspan fill="#39d353">&amp;</tspan><tspan fill="#2fbf4f">-h</tspan><tspan fill="#26a641">*</tspan><tspan fill="#1f9e48">c</tspan><tspan fill="#26a641">*****-</tspan><tspan fill="#39d353">\</tspan><tspan fill="#6ef08a">00</tspan><tspan fill="#39d353">|</tspan></text>
+<text x="28" y="192" class="fade" style="animation-delay:1.80s"><tspan fill="#0e4429">  </tspan><tspan fill="#178a3e">r</tspan><tspan fill="#1f9e48">c</tspan><tspan fill="#2fbf4f">h</tspan><tspan fill="#39d353">$</tspan><tspan fill="#6ef08a">0</tspan><tspan fill="#2fbf4f">/</tspan><tspan fill="#106b34">::</tspan><tspan fill="#1f9e48">ccc</tspan><tspan fill="#178a3e">r</tspan><tspan fill="#1f9e48">cc</tspan><tspan fill="#26a641">*</tspan><tspan fill="#1f9e48">c</tspan><tspan fill="#178a3e">rr</tspan><tspan fill="#39d353">\/</tspan></text>
+<text x="28" y="211" class="fade" style="animation-delay:1.87s"><tspan fill="#0e4429">   </tspan><tspan fill="#1f9e48">\</tspan><tspan fill="#178a3e">-</tspan><tspan fill="#39d353">\&amp;</tspan><tspan fill="#1f9e48">/</tspan><tspan fill="#106b34">:</tspan><tspan fill="#2fbf4f">h</tspan><tspan fill="#39d353">$&amp;$</tspan><tspan fill="#2fbf4f">hh</tspan><tspan fill="#39d353">$&amp;</tspan><tspan fill="#2fbf4f">h</tspan><tspan fill="#1f9e48">c</tspan><tspan fill="#106b34">:</tspan><tspan fill="#178a3e">\</tspan><tspan fill="#39d353">$</tspan></text>
+<text x="28" y="230" class="fade" style="animation-delay:1.94s"><tspan fill="#0e4429">      </tspan><tspan fill="#26a641">-</tspan><tspan fill="#106b34">/:</tspan><tspan fill="#26a641">\</tspan><tspan fill="#2fbf4f">hh</tspan><tspan fill="#26a641">*</tspan><tspan fill="#106b34">:.</tspan><tspan fill="#178a3e">r</tspan><tspan fill="#1f9e48">cc</tspan><tspan fill="#178a3e">r</tspan><tspan fill="#106b34">.</tspan><tspan fill="#0e4429">`</tspan><tspan fill="#106b34">:</tspan><tspan fill="#178a3e">r</tspan></text>
+<text x="28" y="249" class="fade" style="animation-delay:2.01s"><tspan fill="#0e4429">      </tspan><tspan fill="#106b34">.  </tspan><tspan fill="#0e4429">`</tspan><tspan fill="#178a3e">r</tspan><tspan fill="#1f9e48">c</tspan><tspan fill="#178a3e">rr-</tspan><tspan fill="#1f9e48">cc</tspan><tspan fill="#26a641">**</tspan><tspan fill="#106b34">\..:</tspan></text>
+<text x="28" y="268" class="fade" style="animation-delay:2.08s"><tspan fill="#0e4429">      </tspan><tspan fill="#106b34">.  </tspan><tspan fill="#1f9e48">/</tspan><tspan fill="#26a641">*</tspan><tspan fill="#39d353">$$&amp;&amp;$</tspan><tspan fill="#26a641">*</tspan><tspan fill="#2fbf4f">h</tspan><tspan fill="#6ef08a">0</tspan><tspan fill="#26a641">*</tspan><tspan fill="#178a3e">rr</tspan></text>
+<text x="28" y="287" class="fade" style="animation-delay:2.15s"><tspan fill="#0e4429">        </tspan><tspan fill="#106b34">.</tspan><tspan fill="#1f9e48">c</tspan><tspan fill="#2fbf4f">h</tspan><tspan fill="#6ef08a">0</tspan><tspan fill="#39d353">$</tspan><tspan fill="#1f9e48">c</tspan><tspan fill="#178a3e">rr</tspan><tspan fill="#106b34">:</tspan><tspan fill="#1f9e48">c</tspan><tspan fill="#2fbf4f">h</tspan><tspan fill="#1f9e48">c</tspan><tspan fill="#178a3e">r</tspan><tspan fill="#2fbf4f">h</tspan></text>
+<text x="28" y="306" class="fade" style="animation-delay:2.22s"><tspan fill="#0e4429">         </tspan><tspan fill="#178a3e">|</tspan><tspan fill="#1f9e48">c</tspan><tspan fill="#2fbf4f">hh</tspan><tspan fill="#1f9e48">c</tspan><tspan fill="#2fbf4f">h</tspan><tspan fill="#39d353">&amp;-</tspan><tspan fill="#1f9e48">c</tspan><tspan fill="#26a641">*</tspan><tspan fill="#2fbf4f">hh</tspan><tspan fill="#26a641">|</tspan></text>
+<text x="28" y="325" class="fade" style="animation-delay:2.29s"><tspan fill="#0e4429">         </tspan><tspan fill="#39d353">\</tspan><tspan fill="#2fbf4f">-</tspan><tspan fill="#26a641">-</tspan><tspan fill="#39d353">&amp;</tspan><tspan fill="#2fbf4f">h</tspan><tspan fill="#39d353">&amp;&amp;&amp;&amp;$$</tspan><tspan fill="#2fbf4f">h</tspan><tspan fill="#1f9e48">/ </tspan><tspan fill="#178a3e">-</tspan></text>
+<text x="28" y="344" class="fade" style="animation-delay:2.36s"><tspan fill="#0e4429">            </tspan><tspan fill="#106b34">\</tspan><tspan fill="#26a641">\</tspan><tspan fill="#39d353">&amp;&amp;&amp;$</tspan><tspan fill="#2fbf4f">hh</tspan><tspan fill="#26a641">/  </tspan><tspan fill="#39d353">/---</tspan></text>
+<text x="28" y="363" class="fade" style="animation-delay:2.43s"><tspan fill="#0e4429">             </tspan><tspan fill="#106b34">\</tspan><tspan fill="#26a641">\</tspan><tspan fill="#39d353">$</tspan><tspan fill="#2fbf4f">h</tspan><tspan fill="#26a641">*</tspan><tspan fill="#2fbf4f">h</tspan><tspan fill="#178a3e">/  </tspan><tspan fill="#1f9e48">/</tspan><tspan fill="#6ef08a">/</tspan><tspan fill="#6ef08a">0</tspan><tspan fill="#39d353">&amp;&amp;</tspan><tspan fill="#6ef08a">-</tspan><tspan fill="#39d353">--</tspan></text>
+<text x="28" y="382" class="fade" style="animation-delay:2.50s"><tspan fill="#0e4429">           </tspan><tspan fill="#0e4429">`  </tspan><tspan fill="#178a3e">r</tspan><tspan fill="#1f9e48">c</tspan><tspan fill="#2fbf4f">hh</tspan><tspan fill="#106b34">/  </tspan><tspan fill="#0e4429">`</tspan><tspan fill="#6ef08a">|0000000</tspan></text>
+<text x="296.8" y="97" class="fade" style="animation-delay:1.70s"><tspan class="title">aryan</tspan><tspan class="at">@</tspan><tspan class="title">loop</tspan></text>
+<text x="296.8" y="116" class="dim fade" style="animation-delay:1.77s">--------------------------</text>
+<text x="296.8" y="135" class="fade" style="animation-delay:1.84s"><tspan class="key">OS</tspan><tspan class="fg">: Loop Health · Engineering</tspan></text>
+<text x="296.8" y="154" class="fade" style="animation-delay:1.91s"><tspan class="key">Role</tspan><tspan class="fg">: Software Engineer</tspan></text>
+<text x="296.8" y="173" class="fade" style="animation-delay:1.98s"><tspan class="key">Uptime</tspan><tspan class="fg">: shipping since Jun 2026</tspan></text>
+<text x="296.8" y="192" class="fade" style="animation-delay:2.05s"><tspan class="key">Host</tspan><tspan class="fg">: IIT Bombay · B.Tech &#x27;26</tspan></text>
+<text x="296.8" y="211" class="fade" style="animation-delay:2.12s"><tspan class="key">Locale</tspan><tspan class="fg">: Bengaluru, IN</tspan></text>
+<text x="296.8" y="230" class="fade" style="animation-delay:2.19s"><tspan class="key">Shell</tspan><tspan class="fg">: zsh + too many aliases</tspan></text>
+<text x="296.8" y="249" class="fade" style="animation-delay:2.26s"><tspan class="key">Langs</tspan><tspan class="fg">: Java · Python · TypeScript · Rust</tspan></text>
+<text x="296.8" y="268" class="fade" style="animation-delay:2.33s"><tspan class="key">Backend</tspan><tspan class="fg">: Spring Boot · jOOQ · Pub/Sub · Temporal</tspan></text>
+<text x="296.8" y="287" class="fade" style="animation-delay:2.40s"><tspan class="key">Data</tspan><tspan class="fg">: Postgres · Neo4j · Redis · Kafka</tspan></text>
+<text x="296.8" y="306" class="fade" style="animation-delay:2.47s"><tspan class="key">Infra</tspan><tspan class="fg">: GCP · Docker · Datadog</tspan></text>
+<text x="296.8" y="325" class="fade" style="animation-delay:2.54s"><tspan class="key">Focus</tspan><tspan class="fg">: event-driven, boring-reliable systems</tspan></text>
+<text x="296.8" y="344" class="fade" style="animation-delay:2.61s"><tspan class="key">Offline</tspan><tspan class="fg">: astrophotography · travel</tspan></text>
+<g class="fade" style="animation-delay:2.75s"><rect x="296.8" y="369" width="24" height="16" rx="2" fill="#0d1117"/><rect x="322.8" y="369" width="24" height="16" rx="2" fill="#ff7b72"/><rect x="348.8" y="369" width="24" height="16" rx="2" fill="#3fb950"/><rect x="374.8" y="369" width="24" height="16" rx="2" fill="#d29922"/><rect x="400.8" y="369" width="24" height="16" rx="2" fill="#58a6ff"/><rect x="426.8" y="369" width="24" height="16" rx="2" fill="#bc8cff"/><rect x="452.8" y="369" width="24" height="16" rx="2" fill="#39c5cf"/><rect x="478.8" y="369" width="24" height="16" rx="2" fill="#e6edf3"/></g>
+<g class="fade" style="animation-delay:2.97s"><text x="28" y="415"><tspan class="title">aryan@loop</tspan><tspan class="fg">:</tspan><tspan class="path">~</tspan><tspan class="fg">$ </tspan></text><rect class="cursor" x="145.6" y="402" width="8.4" height="17" fill="#39d353"/></g>
+</svg>
